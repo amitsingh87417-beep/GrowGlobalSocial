@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Grow Global Social — Multi-Platform Social Growth Engine</title>
+    <meta name="description" content="Earn free coins daily and boost your Instagram, TikTok, YouTube & X (Twitter) views, likes, subscribers and followers instantly on Grow Global Social.">
+    <meta name="keywords" content="Grow Global Social, Instagram views boost, free coins social booster, TikTok likes, YouTube views, Twitter views, social media growth">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://growglobalsocial.vercel.app/">
+    <meta name="theme-color" content="#070b18">
+
+    <!-- Google Search & Multi-Device Favicons (48px multiples for Google Search) -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://growglobalsocial.vercel.app/">
+    <meta property="og:site_name" content="Grow Global Social">
+    <meta property="og:title" content="Grow Global Social — Multi-Platform Social Growth Engine">
+    <meta property="og:description" content="Complete daily tasks to earn free coins and boost Instagram, TikTok, YouTube & X profiles instantly.">
+    <meta property="og:image" content="https://growglobalsocial.vercel.app/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grow Global Social — Multi-Platform Social Growth Engine">
+    <meta name="twitter:description" content="Earn free coins daily and boost your Instagram, TikTok, YouTube & X profiles instantly.">
+    <meta name="twitter:image" content="https://growglobalsocial.vercel.app/og-image.png">
+
+    <!-- Structured Data for Google Logo & Site Name -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Grow Global Social",
+          "url": "https://growglobalsocial.vercel.app/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Grow Global Social",
+          "url": "https://growglobalsocial.vercel.app/",
+          "logo": "https://growglobalsocial.vercel.app/icon-512.png"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Search Console Verification Meta Tag -->
+    <meta name="google-site-verification" content="-eDsCqidZtwALl8qQWNGeEwpwkUZdx3OGFXGk950IQ4" />
+
+    <!-- HILLTOP ADS IN-PAGE PUSH SCRIPT -->
+    <script>
+    (function(uwuout){
+    var d = document,
+        s = d.createElement('script'),
+        l = d.currentScript || d.scripts[d.scripts.length - 1];
+    s.settings = uwuout || {};
+    s.src = "\/\/juvenilechoice.com\/bJX.Vjs_d\/GClS0YYVW\/cS\/QeRmA9pusZIUElak\/PATtcm1dN\/TBQ\/xeM\/Tmc\/tHNNzVU\/1ZN\/DpEGydMwQg";
+    s.async = true;
+    s.referrerPolicy = 'no-referrer-when-downgrade';
+    l.parentNode.insertBefore(s, l);
+    })({})
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root{
+          --bg:#070b18;
+          --card:rgba(16,24,45,.88);
+          --card-solid:#10182d;
+          --border:rgba(255,255,255,.10);
+          --text:#f8fafc;
+          --muted:#94a3b8;
+          --primary:#6d5dfc;
+          --secondary:#00d4ff;
+          --green:#22c55e;
+          --yellow:#fbbf24;
+          --danger:#fb4f6d;
+        }
+        *{box-sizing:border-box;}
+        html{scroll-behavior:smooth;}
+        body{
+          margin:0;
+          background:
+            radial-gradient(circle at 12% 0%,rgba(109,93,252,.22),transparent 38%),
+            radial-gradient(circle at 88% 8%,rgba(0,212,255,.16),transparent 34%),
+            var(--bg);
+          color:var(--text);
+          font-family:'Plus Jakarta Sans',sans-serif;
+          min-height:100vh;
+          overflow-x:hidden;
+        }
+        button,input,textarea{font-family:inherit;}
+        button{-webkit-tap-highlight-color:transparent;}
+
+        /* RESPONSIVE APP SHELL (Mobile -> Tablet -> Laptop -> Desktop) */
+        .app{
+          width:100%;
+          max-width:560px;
+          margin:0 auto;
+          min-height:100vh;
+          padding-bottom:96px;
+        }
+        @media(min-width: 768px) {
+          .app {
+            max-width: 760px;
+            padding-bottom: 44px;
+            border-left: 1px solid rgba(255,255,255,0.06);
+            border-right: 1px solid rgba(255,255,255,0.06);
+            box-shadow: 0 0 60px rgba(0,0,0,0.45);
+          }
+        }
+        @media(min-width: 1024px) {
+          .app {
+            max-width: 1180px;
+            border-left: 1px solid rgba(255,255,255,0.07);
+            border-right: 1px solid rgba(255,255,255,0.07);
+          }
+        }
+
+        /* TOP HEADER BAR */
+        .topbar{
+          position:sticky;top:0;z-index:60;
+          padding:12px 16px;
+          background:rgba(7,11,24,.92);
+          backdrop-filter:blur(24px);
+          -webkit-backdrop-filter:blur(24px);
+          border-bottom:1px solid rgba(255,255,255,.09);
+        }
+        @media(min-width: 1024px){
+          .topbar{padding:14px 28px;}
+        }
+        .topbar-inner{
+          display:flex;align-items:center;justify-content:space-between;gap:12px;
+        }
+        .topbar-left{display:flex;align-items:center;gap:10px;min-width:0;}
+        .topbar-right{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+
+        .icon-btn{
+          width:40px;height:40px;border-radius:13px;
+          display:grid;place-items:center;
+          background:rgba(255,255,255,.06);
+          border:1px solid rgba(255,255,255,.12);
+          color:#f8fafc;font-size:15px;cursor:pointer;
+          transition:all .2s ease;flex-shrink:0;
+        }
+        .icon-btn:hover{background:rgba(109,93,252,.25);border-color:rgba(0,212,255,.45);}
+        .icon-btn:active{transform:scale(.95);}
+
+        .top-back-btn{
+          display:none;
+          align-items:center;gap:6px;
+          height:38px;padding:0 12px;border-radius:12px;
+          background:rgba(0,212,255,.12);
+          border:1px solid rgba(0,212,255,.35);
+          color:#00d4ff;font-size:12px;font-weight:800;cursor:pointer;
+          transition:.2s;flex-shrink:0;
+        }
+        .top-back-btn.visible{display:inline-flex;}
+        .top-back-btn:hover{background:rgba(0,212,255,.22);color:#fff;}
+
+        .brand{display:flex;align-items:center;gap:10px;cursor:pointer;min-width:0;}
+        .brand-logo{
+          width:42px;height:42px;border-radius:14px;overflow:hidden;
+          display:grid;place-items:center;flex-shrink:0;
+          background:linear-gradient(135deg,#6d5dfc,#00d4ff);
+          box-shadow:0 8px 24px rgba(109,93,252,.38);
+        }
+        .brand-logo img{width:100%;height:100%;object-fit:cover;display:block;}
+        .brand-title{font-size:15px;font-weight:800;letter-spacing:-0.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+        .brand-sub{font-size:10px;color:var(--muted);margin-top:1px;white-space:nowrap;}
+
+        /* DESKTOP / TABLET TOP NAV LINKS */
+        .desktop-nav{
+          display:none;
+          align-items:center;gap:6px;
+          background:rgba(255,255,255,.04);
+          border:1px solid rgba(255,255,255,.08);
+          padding:4px;border-radius:15px;
+        }
+        @media(min-width: 768px){
+          .desktop-nav{display:flex;}
+        }
+        .dnav-btn{
+          border:0;background:transparent;color:#94a3b8;
+          padding:8px 14px;border-radius:11px;
+          font-size:12px;font-weight:700;cursor:pointer;
+          display:inline-flex;align-items:center;gap:7px;
+          transition:all .2s ease;
+        }
+        .dnav-btn:hover{color:#fff;background:rgba(255,255,255,.06);}
+        .dnav-btn.active{
+          color:#fff;
+          background:linear-gradient(135deg,rgba(109,93,252,.85),rgba(0,212,255,.35));
+          border:1px solid rgba(0,212,255,.35);
+          box-shadow:0 4px 16px rgba(109,93,252,.28);
+        }
+
+        .coin-pill{
+          display:flex;align-items:center;gap:7px;
+          background:rgba(255,255,255,.07);
+          border:1px solid rgba(251,191,36,.35);
+          padding:8px 13px;border-radius:999px;
+          font-size:12px;font-weight:800;
+          box-shadow:0 0 18px rgba(251,191,36,.15);
+          cursor:pointer;transition:.2s;
+        }
+        .coin-pill:hover{border-color:#fbbf24;background:rgba(251,191,36,.12);}
+        .coin-icon{color:#fbbf24;}
+
+        /* HAMBURGER DRAWER */
+        .drawer-backdrop{
+          display:none;position:fixed;inset:0;z-index:150;
+          background:rgba(0,0,0,.68);backdrop-filter:blur(6px);
+        }
+        .drawer-backdrop.show{display:block;animation:fadeInModal .2s ease;}
+        .drawer{
+          position:fixed;top:0;left:0;bottom:0;z-index:160;
+          width:295px;max-width:84vw;
+          background:#0b1224;border-right:1px solid rgba(255,255,255,.12);
+          padding:18px;display:flex;flex-direction:column;gap:14px;
+          transform:translateX(-105%);transition:transform .28s cubic-bezier(.16,1,.3,1);
+          box-shadow:16px 0 48px rgba(0,0,0,.65);
+          overflow-y:auto;
+        }
+        .drawer.show{transform:translateX(0);}
+        .drawer-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.09);}
+        .drawer-nav{display:grid;gap:7px;}
+        .drawer-item{
+          width:100%;display:flex;align-items:center;gap:12px;
+          padding:12px 14px;border-radius:14px;
+          border:1px solid rgba(255,255,255,.07);
+          background:rgba(255,255,255,.03);
+          color:#e2e8f0;font-size:13px;font-weight:700;cursor:pointer;
+          text-align:left;transition:.2s;
+        }
+        .drawer-item i{width:20px;text-align:center;color:#00d4ff;}
+        .drawer-item:hover,.drawer-item.active{
+          background:rgba(109,93,252,.22);border-color:rgba(0,212,255,.4);color:#fff;
+        }
+
+        /* VIEWS & PAGE BACK BAR */
+        .view{display:none;padding:18px 16px;animation:fadeIn .26s ease;}
+        .view.active{display:block;}
+        @media(min-width: 1024px){
+          .view{padding:26px 28px;}
+        }
+        @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+        .page-bar{
+          display:flex;align-items:center;justify-content:space-between;gap:12px;
+          margin-bottom:16px;flex-wrap:wrap;
+        }
+        .page-bar-left{display:flex;align-items:center;gap:12px;}
+        .back-btn{
+          display:inline-flex;align-items:center;gap:7px;
+          padding:9px 14px;border-radius:13px;
+          background:rgba(255,255,255,.06);
+          border:1px solid rgba(255,255,255,.14);
+          color:#f8fafc;font-size:12px;font-weight:800;cursor:pointer;
+          transition:all .2s ease;
+        }
+        .back-btn:hover{
+          background:rgba(0,212,255,.16);
+          border-color:rgba(0,212,255,.45);
+          color:#00d4ff;
+        }
+        .back-btn:active{transform:scale(.96);}
+
+        /* DESKTOP MULTI-COLUMN GRIDS */
+        .home-top-grid{display:grid;gap:18px;}
+        @media(min-width: 1024px){
+          .home-top-grid{grid-template-columns:1.25fr 1fr;align-items:stretch;}
+        }
+        .boost-layout{display:grid;gap:18px;}
+        @media(min-width: 1024px){
+          .boost-layout{grid-template-columns:1.2fr .85fr;align-items:start;}
+        }
+        .profile-layout{display:grid;gap:18px;}
+        @media(min-width: 1024px){
+          .profile-layout{grid-template-columns:.9fr 1.1fr;align-items:start;}
+        }
+
+        /* HERO */
+        .hero{
+          position:relative;overflow:hidden;border-radius:26px;padding:24px;
+          background:linear-gradient(135deg,rgba(109,93,252,.98),rgba(44,33,135,.96));
+          box-shadow:0 20px 50px rgba(53,41,170,.3);
+          border:1px solid rgba(255,255,255,.14);
+          display:flex;flex-direction:column;justify-content:space-between;
+        }
+        .hero:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-70px;top:-70px;background:rgba(255,255,255,.12);}
+        .hero:after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;left:-40px;bottom:-55px;background:rgba(0,212,255,.16);}
+        .hero-content{position:relative;z-index:2;}
+        .hero-label{color:rgba(255,255,255,.8);font-size:11px;font-weight:700;letter-spacing:0.6px;}
+        .balance{font-size:42px;font-weight:800;letter-spacing:-1.5px;margin:4px 0;}
+        .balance small{font-size:16px;opacity:.85;letter-spacing:0;}
+        .hero-note{color:rgba(255,255,255,.8);font-size:12px;line-height:1.5;}
+        .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+
+        .btn{border:0;cursor:pointer;padding:12px 18px;border-radius:14px;font-size:12px;font-weight:800;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:8px;}
+        .btn:active{transform:scale(.97);}
+        .btn-light{background:#fff;color:#141129;box-shadow:0 8px 20px rgba(255,255,255,.2);}
+        .btn-light:hover{background:#f1f5f9;}
+        .btn-dark{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.2);}
+        .btn-dark:hover{background:rgba(255,255,255,.22);}
+
+        .section{margin-top:22px;}
+        .section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:10px;}
+        .section-title{font-size:16px;font-weight:800;}
+        .section-link{color:#00d4ff;font-size:11px;font-weight:700;}
+
+        .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+        .stat{padding:16px 10px;border-radius:20px;background:var(--card);border:1px solid var(--border);text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.22);}
+        .stat-icon{font-size:16px;margin-bottom:6px;color:#fbbf24;}
+        .stat-value{font-size:20px;font-weight:800;}
+        .stat-label{font-size:10px;color:var(--muted);margin-top:3px;text-transform:uppercase;letter-spacing:.3px;}
+
+        .progress-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.25);text-align:center;}
+        .progress-top{display:flex;align-items:center;justify-content:space-between;}
+        .progress-title{font-size:13px;font-weight:800;}
+        .progress-percent{font-size:12px;font-weight:800;color:#00d4ff;}
+        .progress-bar{height:10px;margin-top:12px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;}
+        .progress-fill{width:0%;height:100%;border-radius:99px;background:linear-gradient(90deg,#6d5dfc,#00d4ff);transition:width .4s ease;}
+        .progress-foot{display:flex;justify-content:space-between;margin-top:10px;color:var(--muted);font-size:11px;}
+
+        .task-grid{display:grid;gap:12px;grid-template-columns:1fr;}
+        @media(min-width: 768px) {
+          .task-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media(min-width: 1120px) {
+          .task-grid.four-col { grid-template-columns: repeat(2, 1fr); }
+        }
+        .task{
+          position:relative;display:flex;align-items:center;gap:14px;padding:16px 18px;
+          border-radius:22px;background:var(--card);border:1px solid var(--border);transition:.22s;cursor:pointer;
+        }
+        .task:hover{border-color:rgba(0,212,255,.5);transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.35);}
+        .task-icon{
+          width:50px;height:50px;flex:0 0 50px;border-radius:16px;display:grid;place-items:center;
+          background:rgba(109,93,252,.18);color:#00d4ff;font-size:18px;border:1px solid rgba(109,93,252,.32);
+        }
+        .task-info{min-width:0;flex:1;text-align:left;}
+        .task-title{font-size:14px;font-weight:800;}
+        .task-desc{color:var(--muted);font-size:11px;margin-top:3px;}
+        .task-reward{color:#fbbf24;font-size:11px;font-weight:800;margin-top:6px;display:flex;align-items:center;gap:5px;}
+        .task-btn{border:0;background:linear-gradient(135deg,#6d5dfc,#00d4ff);color:white;padding:10px 16px;border-radius:13px;font-size:11px;font-weight:800;cursor:pointer;box-shadow:0 5px 15px rgba(109,93,252,.3);flex-shrink:0;}
+
+        .referral{
+          overflow:hidden;position:relative;border-radius:24px;padding:22px;
+          background:linear-gradient(135deg,rgba(0,212,255,.15),rgba(109,93,252,.18));
+          border:1px solid rgba(0,212,255,.25);
+          box-shadow:0 10px 30px rgba(0,0,0,.2);
+        }
+        .referral h3{margin:0;font-size:16px;font-weight:800;display:flex;align-items:center;gap:8px;}
+        .referral p{margin:6px 0 14px;color:#cbd5e1;font-size:12px;line-height:1.5;}
+
+        .ad-box{min-height:75px;display:flex;align-items:center;justify-content:center;border-radius:18px;border:1px dashed rgba(255,255,255,.15);color:#64748b;font-size:11px;background:rgba(255,255,255,.02);overflow:hidden;padding:10px;}
+
+        /* MOBILE BOTTOM NAV (Hidden on Tablet/Laptop/Desktop where top nav is active) */
+        .bottom-nav{
+          position:fixed;left:50%;transform:translateX(-50%);bottom:0;z-index:90;
+          width:100%;max-width:560px;padding:9px 14px;display:grid;grid-template-columns:repeat(4,1fr);
+          gap:6px;border-radius:20px 20px 0 0;background:rgba(10,15,30,0.97);backdrop-filter:blur(32px);
+          -webkit-backdrop-filter:blur(32px);
+          border-top:1px solid rgba(255,255,255,0.14);
+          box-shadow:0 -10px 30px rgba(0,0,0,0.8);
+        }
+        @media(min-width: 768px) {
+          .bottom-nav { display: none; }
+        }
+        .nav-btn{
+          border:0;background:transparent;color:#94a3b8;padding:8px 4px;border-radius:14px;
+          font-size:10px;font-weight:700;cursor:pointer;transition:all 0.25s ease;
+          display:flex;flex-direction:column;align-items:center;justify-content:center;
+        }
+        .nav-btn i{display:block;font-size:16px;margin-bottom:4px;}
+        .nav-btn.active{
+          color:white;
+          background:rgba(109,93,252,0.32);
+          border:1px solid rgba(0,212,255,0.35);
+        }
+
+        .card{border-radius:24px;background:var(--card);border:1px solid var(--border);padding:20px;margin-bottom:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);}
+        .page-title{font-size:22px;font-weight:800;margin:0;letter-spacing:-0.5px;}
+        .page-sub{color:var(--muted);font-size:12px;margin-top:2px;}
+
+        .withdraw-balance{text-align:center;padding:22px;}
+        .withdraw-balance .amount{font-size:38px;font-weight:800;color:#fbbf24;letter-spacing:-1px;}
+        .withdraw-balance p{color:var(--muted);font-size:11px;margin:2px 0;}
+
+        .payout-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+        .payout{cursor:pointer;text-align:left;border:1px solid rgba(255,255,255,.10);background:rgba(14,21,38,.95);color:white;padding:15px;border-radius:18px;transition:0.2s;}
+        .payout:hover{border-color:rgba(251,191,36,.55);transform:translateY(-1px);}
+        .payout.selected{border-color:#fbbf24;background:rgba(251,191,36,.15);box-shadow:0 0 20px rgba(251,191,36,0.2);}
+        .payout strong{display:block;font-size:13px;font-weight:800;}
+        .payout span{display:block;margin-top:5px;color:#fbbf24;font-size:11px;display:flex;align-items:center;gap:5px;font-weight:700;}
+
+        .summary-box{
+          background:rgba(0,212,255,.07);border:1px solid rgba(0,212,255,.25);
+          border-radius:16px;padding:14px;margin-bottom:14px;
+        }
+        .summary-row{display:flex;justify-content:space-between;align-items:center;font-size:12px;padding:4px 0;}
+        .summary-row span:first-child{color:#94a3b8;}
+        .summary-row span:last-child{font-weight:800;color:#f8fafc;}
+
+        .form-label{display:block;margin:14px 0 6px;color:#cbd5e1;font-size:11px;font-weight:700;letter-spacing:.3px;}
+        .input-wrap{position:relative;}
+        .input{width:100%;border:1px solid var(--border);outline:none;border-radius:14px;background:rgba(255,255,255,.04);color:white;padding:13px 14px;font-size:13px;transition:.2s;}
+        .input:focus{border-color:#00d4ff;background:rgba(255,255,255,.07);box-shadow:0 0 15px rgba(0,212,255,.15);}
+        .pass-toggle{
+          position:absolute;right:12px;top:50%;transform:translateY(-50%);
+          border:0;background:transparent;color:#94a3b8;cursor:pointer;padding:4px;font-size:13px;
+        }
+        .pass-toggle:hover{color:#00d4ff;}
+        .full-btn{width:100%;margin-top:16px;background:linear-gradient(135deg,#6d5dfc,#00d4ff);color:white;box-shadow:0 10px 25px rgba(109,93,252,.35);}
+        .full-btn:hover{opacity:.95;}
+
+        .profile{text-align:center;padding:24px 18px;}
+        .avatar{width:78px;height:78px;margin:auto;display:grid;place-items:center;border-radius:26px;background:linear-gradient(135deg,#6d5dfc,#00d4ff);font-size:28px;box-shadow:0 15px 35px rgba(109,93,252,.4);border:2px solid rgba(255,255,255,.2);}
+        .profile-name{margin-top:12px;font-size:19px;font-weight:800;}
+        .profile-email{color:var(--muted);font-size:12px;margin-top:3px;}
+
+        .menu{display:grid;gap:9px;}
+        .menu button{width:100%;display:flex;align-items:center;gap:13px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:white;padding:14px;border-radius:16px;text-align:left;font-size:13px;font-weight:700;cursor:pointer;transition:.2s;}
+        .menu button:hover{background:rgba(255,255,255,.06);border-color:rgba(0,212,255,.35);}
+        .menu button i{width:22px;text-align:center;color:#00d4ff;font-size:15px;}
+
+        /* MODALS */
+        .modal-wrap{display:none;position:fixed;inset:0;z-index:200;padding:16px;align-items:center;justify-content:center;background:rgba(0,0,0,.76);backdrop-filter:blur(12px);}
+        .modal-wrap.show{display:flex;animation:fadeInModal .22s ease;}
+        @keyframes fadeInModal{from{opacity:0}to{opacity:1}}
+        .modal{width:100%;max-width:460px;max-height:86vh;overflow:auto;border-radius:24px;padding:22px;background:#0e1526;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 70px rgba(0,0,0,.75);text-align:center;animation:scaleUp .26s cubic-bezier(0.16, 1, 0.3, 1);}
+        @keyframes scaleUp{from{transform:scale(0.92);opacity:0}to{transform:scale(1);opacity:1}}
+        .modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;}
+        .modal-head-left{display:flex;align-items:center;gap:8px;}
+        .modal-title{font-size:16px;font-weight:800;text-align:left;}
+        .close{width:34px;height:34px;border:0;border-radius:11px;background:rgba(255,255,255,.08);color:white;cursor:pointer;transition:.2s;display:grid;place-items:center;}
+        .close:hover{background:rgba(255,255,255,.18);}
+        .timer{font-size:56px;font-weight:800;text-align:center;padding:18px 0;color:#00d4ff;text-shadow:0 0 25px rgba(0,212,255,.35);}
+        .timer-text{text-align:center;color:var(--muted);font-size:12px;line-height:1.5;}
+
+        .toast{position:fixed;z-index:500;left:50%;bottom:84px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#131c35;border:1px solid rgba(0,212,255,.4);color:white;padding:12px 18px;border-radius:15px;font-size:12px;font-weight:700;box-shadow:0 20px 40px rgba(0,0,0,.55);transition:.28s cubic-bezier(0.16, 1, 0.3, 1);max-width:90vw;text-align:center;}
+        @media(min-width: 768px){.toast{bottom:28px;}}
+        .toast.show{opacity:1;transform:translate(-50%,0);}
+
+        .auth{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;}
+        .auth-box{width:100%;max-width:440px;border-radius:30px;padding:28px;background:rgba(12,18,36,.94);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px rgba(0,0,0,.65);backdrop-filter:blur(20px);}
+        .auth-logo{width:74px;height:74px;margin:0 auto 14px;border-radius:22px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#6d5dfc,#00d4ff);box-shadow:0 15px 35px rgba(109,93,252,.42);}
+        .auth-logo img{width:100%;height:100%;object-fit:cover;display:block;}
+        .auth-title{text-align:center;font-size:24px;font-weight:800;letter-spacing:-0.5px;}
+        .auth-sub{text-align:center;color:var(--muted);font-size:12px;margin:5px 0 16px;}
+        .auth-tabs{display:grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.05);padding:4px;border-radius:14px;margin-bottom:16px;}
+        .auth-tab{border:0;color:var(--muted);background:transparent;border-radius:11px;padding:10px;font-size:12px;font-weight:800;cursor:pointer;transition:.2s;}
+        .auth-tab.active{background:linear-gradient(135deg,#6d5dfc,#5948fc);color:white;box-shadow:0 5px 15px rgba(109,93,252,.3);}
+        .auth-form{display:none;}
+        .auth-form.active{display:block;}
+        .terms{color:#64748b;text-align:center;font-size:10px;line-height:1.5;margin-top:16px;}
+        .empty{padding:28px 10px;text-align:center;color:var(--muted);font-size:12px;}
+    </style>
+</head>
+<body>
+
+    <!-- AUTHENTICATION SCREEN -->
+    <div id="authScreen" class="auth" style="display:none">
+        <div class="auth-box">
+            <div class="auth-logo">
+                <img src="/icon-192.png" alt="Grow Global Social Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-bolt text-white text-2xl\'></i>';">
+            </div>
+            <div class="auth-title">Grow Global Social</div>
+            <div class="auth-sub">Multi-Platform Social Growth Engine</div>
+
+            <div class="flex items-center justify-center flex-wrap gap-2 mb-4 py-2 px-3 bg-slate-900/80 border border-slate-800 rounded-2xl text-[11px] text-slate-300 font-bold">
+                <span class="flex items-center gap-1 text-pink-400"><i class="fa-brands fa-instagram"></i> Insta</span>
+                <span class="flex items-center gap-1 text-white"><i class="fa-brands fa-tiktok"></i> TikTok</span>
+                <span class="flex items-center gap-1 text-red-500"><i class="fa-brands fa-youtube"></i> YouTube</span>
+                <span class="flex items-center gap-1 text-cyan-400"><i class="fa-brands fa-x-twitter"></i> X</span>
+            </div>
+
+            <div class="auth-tabs">
+                <button type="button" id="tabLoginBtn" class="auth-tab active" onclick="switchAuthTab('login', this)">Login</button>
+                <button type="button" id="tabRegisterBtn" class="auth-tab" onclick="switchAuthTab('register', this)">Create Account</button>
+            </div>
+
+            <div id="authError" class="text-xs text-red-400 font-medium hidden text-center bg-red-500/10 p-2.5 rounded-xl border border-red-500/20 mb-3"></div>
+
+            <div id="loginForm" class="auth-form active">
+                <label class="form-label">Email</label>
+                <input id="loginEmail" class="input" type="email" placeholder="Enter your email" autocomplete="email" required>
+                <label class="form-label">Password</label>
+                <div class="input-wrap">
+                    <input id="loginPassword" class="input" type="password" placeholder="Enter your password" autocomplete="current-password" required style="padding-right:42px;">
+                    <button type="button" class="pass-toggle" onclick="togglePass('loginPassword', this)" aria-label="Toggle password">
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+                <button type="button" id="loginSubmitBtn" onclick="handleLogin()" class="btn full-btn">
+                    <i class="fa-solid fa-right-to-bracket"></i> Login
+                </button>
+            </div>
+
+            <div id="registerForm" class="auth-form">
+                <label class="form-label">Name</label>
+                <input id="registerName" class="input" placeholder="Your full name" autocomplete="name" required>
+                <label class="form-label">Email</label>
+                <input id="registerEmail" class="input" type="email" placeholder="Your email" autocomplete="email" required>
+                <label class="form-label">Password</label>
+                <div class="input-wrap">
+                    <input id="registerPassword" class="input" type="password" placeholder="Create password (min 6 chars)" minlength="6" autocomplete="new-password" required style="padding-right:42px;">
+                    <button type="button" class="pass-toggle" onclick="togglePass('registerPassword', this)" aria-label="Toggle password">
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+                <button type="button" id="registerSubmitBtn" onclick="handleRegister()" class="btn full-btn">
+                    <i class="fa-solid fa-user-plus"></i> Create Account
+                </button>
+                <button type="button" onclick="switchAuthTab('login', document.getElementById('tabLoginBtn'))" class="w-full mt-3 py-2.5 rounded-xl text-xs font-bold text-cyan-400 bg-white/5 border border-white/10 hover:bg-white/10 transition cursor-pointer">
+                    <i class="fa-solid fa-arrow-left mr-1"></i> Back to Login
+                </button>
+            </div>
+
+            <div class="terms">By continuing you agree to boost rules & terms. Real orders require backend queue processing.</div>
+        </div>
+    </div>
+
+    <!-- SLIDE-OUT HAMBURGER MENU DRAWER -->
+    <div id="drawerBackdrop" class="drawer-backdrop" onclick="closeDrawer()"></div>
+    <aside id="appDrawer" class="drawer" aria-label="Navigation Menu">
+        <div class="drawer-head">
+            <div class="brand" onclick="closeDrawer(); openView('home');">
+                <div class="brand-logo" style="width:36px;height:36px;border-radius:11px;">
+                    <img src="/icon-192.png" alt="Grow Global Social">
+                </div>
+                <div>
+                    <div class="brand-title" style="font-size:14px;">Grow Global Social</div>
+                    <div class="brand-sub">Quick Navigation</div>
+                </div>
+            </div>
+            <button type="button" class="back-btn" style="padding:7px 11px;font-size:11px;" onclick="closeDrawer()">
+                <i class="fa-solid fa-arrow-left"></i> Back
+            </button>
+        </div>
+
+        <div class="drawer-nav">
+            <button type="button" id="drawerHome" class="drawer-item active" onclick="closeDrawer(); openView('home');">
+                <i class="fa-solid fa-house"></i> Home Dashboard
+            </button>
+            <button type="button" id="drawerWithdraw" class="drawer-item" onclick="closeDrawer(); openView('withdraw');">
+                <i class="fa-solid fa-rocket"></i> Social Booster (Withdraw)
+            </button>
+            <button type="button" id="drawerTasks" class="drawer-item" onclick="closeDrawer(); openView('tasks');">
+                <i class="fa-solid fa-list-check"></i> Task Wall (Earn Coins)
+            </button>
+            <button type="button" id="drawerProfile" class="drawer-item" onclick="closeDrawer(); openView('profile');">
+                <i class="fa-solid fa-user"></i> My Profile & Support
+            </button>
+        </div>
+
+        <div style="border-top:1px solid rgba(255,255,255,.08);padding-top:12px;" class="drawer-nav">
+            <button type="button" class="drawer-item" onclick="closeDrawer(); showWithdrawHistory();">
+                <i class="fa-solid fa-receipt"></i> Boost Orders History
+            </button>
+            <button type="button" class="drawer-item" onclick="closeDrawer(); showHistory();">
+                <i class="fa-solid fa-clock-rotate-left"></i> Activity History
+            </button>
+            <button type="button" class="drawer-item" onclick="closeDrawer(); shareReferralLink();">
+                <i class="fa-solid fa-share-nodes"></i> Invite Friends (+50 Coins)
+            </button>
+            <button type="button" class="drawer-item" style="color:#fbbf24;" onclick="closeDrawer(); resetTaskLock();">
+                <i class="fa-solid fa-rotate-right" style="color:#fbbf24;"></i> Reset Stuck Task
+            </button>
+            <button type="button" class="drawer-item" style="color:#fb4f6d;" onclick="closeDrawer(); logout();">
+                <i class="fa-solid fa-right-from-bracket" style="color:#fb4f6d;"></i> Logout
+            </button>
+        </div>
+    </aside>
+
+    <!-- MAIN APP CONTAINER -->
+    <div id="app" class="app" style="display:none">
+        <header class="topbar">
+            <div class="topbar-inner">
+                <div class="topbar-left">
+                    <button type="button" class="icon-btn" onclick="openDrawer()" aria-label="Open Menu" title="Menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <button type="button" id="topBackBtn" class="top-back-btn" onclick="goBack()" title="Go Back">
+                        <i class="fa-solid fa-arrow-left"></i> <span>Back</span>
+                    </button>
+                    <div class="brand" onclick="openView('home')">
+                        <div class="brand-logo">
+                            <img src="/icon-192.png" alt="Grow Global Social Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-bolt text-white\'></i>';">
+                        </div>
+                        <div>
+                            <div class="brand-title">Grow Global Social</div>
+                            <div class="brand-sub">Multi-Platform Growth Engine</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desktop & Laptop Horizontal Navigation -->
+                <nav class="desktop-nav" aria-label="Desktop Navigation">
+                    <button type="button" id="dnavHome" class="dnav-btn active" onclick="openView('home')">
+                        <i class="fa-solid fa-house"></i> Home
+                    </button>
+                    <button type="button" id="dnavWithdraw" class="dnav-btn" onclick="openView('withdraw')">
+                        <i class="fa-solid fa-rocket"></i> Boost
+                    </button>
+                    <button type="button" id="dnavTasks" class="dnav-btn" onclick="openView('tasks')">
+                        <i class="fa-solid fa-list-check"></i> Tasks
+                    </button>
+                    <button type="button" id="dnavProfile" class="dnav-btn" onclick="openView('profile')">
+                        <i class="fa-solid fa-user"></i> Profile
+                    </button>
+                </nav>
+
+                <div class="topbar-right">
+                    <div class="coin-pill" onclick="openView('withdraw')" title="Go to Social Booster">
+                        <i class="fa-solid fa-coins coin-icon"></i>
+                        <span id="topCoins">0</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- HOME VIEW -->
+        <main id="homeView" class="view active">
+            <div class="home-top-grid">
+                <section class="hero">
+                    <div class="hero-content">
+                        <div class="hero-label">AVAILABLE COINS FOR BOOSTING</div>
+                        <div class="balance"><span id="balance">0</span> <small>coins</small></div>
+                        <div class="hero-note">Complete daily task walls to earn coins and boost your Instagram, TikTok, YouTube & Twitter profiles instantly.</div>
+
+                        <div class="flex items-center flex-wrap gap-1.5 mt-3 pt-3 border-t border-white/15 text-[11px] font-extrabold text-white/95">
+                            <span class="text-white/75">Supported:</span>
+                            <span class="bg-black/30 px-2.5 py-1 rounded-lg flex items-center gap-1"><i class="fa-brands fa-instagram text-pink-400"></i> Insta</span>
+                            <span class="bg-black/30 px-2.5 py-1 rounded-lg flex items-center gap-1"><i class="fa-brands fa-tiktok text-white"></i> TikTok</span>
+                            <span class="bg-black/30 px-2.5 py-1 rounded-lg flex items-center gap-1"><i class="fa-brands fa-youtube text-red-500"></i> YouTube</span>
+                            <span class="bg-black/30 px-2.5 py-1 rounded-lg flex items-center gap-1"><i class="fa-brands fa-x-twitter text-cyan-400"></i> X</span>
+                        </div>
+
+                        <div class="hero-actions">
+                            <button type="button" class="btn btn-light" onclick="openView('withdraw')"><i class="fa-solid fa-rocket"></i> Boost Now</button>
+                            <button type="button" class="btn btn-dark" onclick="openView('tasks')"><i class="fa-solid fa-coins text-yellow-400"></i> Earn Coins</button>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="flex flex-col gap-4 justify-between">
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <div class="stat-value" id="tasksDone">0</div>
+                            <div class="stat-label">Tasks Done</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-icon"><i class="fa-solid fa-fire"></i></div>
+                            <div class="stat-value" id="streak">1</div>
+                            <div class="stat-label">Day Streak</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-icon"><i class="fa-solid fa-gift"></i></div>
+                            <div class="stat-value" id="bonusCount">0</div>
+                            <div class="stat-label">Bonuses</div>
+                        </div>
+                    </div>
+
+                    <div class="progress-card space-y-3">
+                        <div class="progress-top">
+                            <div class="progress-title">Daily 100 Tasks Goal</div>
+                            <div class="progress-percent" id="progressPercent">0%</div>
+                        </div>
+                        <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+                        <div class="progress-foot">
+                            <span><span id="todayCount">0</span> / 100 completed</span>
+                            <span class="text-yellow-400 font-bold"><i class="fa-solid fa-coins text-yellow-400"></i> +250 Coins Reward</span>
+                        </div>
+                        <div class="flex justify-center w-full mt-2">
+                            <button type="button" id="claim-100-btn" onclick="claimDaily100Bonus()" class="w-full max-w-xs bg-slate-800 text-slate-400 text-xs font-extrabold px-6 py-3 rounded-xl transition cursor-not-allowed" disabled>
+                                Complete 100 Tasks to Claim
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="section">
+                <div class="section-head">
+                    <div class="section-title">Task Wall (Earn Coins)</div>
+                    <div class="section-link" id="task-counter-text">Completed Today: 0</div>
+                </div>
+                <div class="task-grid">
+                    <div class="task" onclick="startAdTask('Link Surf', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-link"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Link Surf</div>
+                            <div class="task-desc">Wait 10s • Earn coins for views</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                    <div class="task" onclick="startAdTask('Tap & Win', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Tap & Win</div>
+                            <div class="task-desc">Wait 10s • Quick follower task</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                    <div class="task" onclick="startAdTask('Site Visit', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Site Visit</div>
+                            <div class="task-desc">Wait 10s • Partner engagement</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                    <div class="task" onclick="startAdTask('Watch & Earn', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-video"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Watch & Earn</div>
+                            <div class="task-desc">Wait 10s • Daily engagement goal</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="referral">
+                    <h3><i class="fa-solid fa-users text-yellow-400"></i> Invite Friends & Earn</h3>
+                    <p>Share your referral link with friends. Friend gets +25 bonus, you get +50 coins when they boost.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-3">
+                        <button type="button" class="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:opacity-95 text-white py-3.5 rounded-2xl text-xs md:text-sm font-bold transition shadow-lg shadow-cyan-500/25 cursor-pointer flex items-center justify-center gap-2" onclick="shareReferralLink()">
+                            <i class="fa-solid fa-share-nodes"></i> Share Link
+                        </button>
+                        <button type="button" class="w-full bg-slate-900/90 hover:bg-slate-800 border border-cyan-500/35 text-cyan-300 py-3.5 rounded-2xl text-xs md:text-sm font-bold transition cursor-pointer flex items-center justify-center gap-2" onclick="copyReferralLink()">
+                            <i class="fa-regular fa-copy"></i> Copy Referral Link
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HILLTOP ADS BANNER CONTAINER BELOW INVITE FRIENDS -->
+            <section class="section">
+                <div id="hilltop-banner-container" class="ad-box">
+                    <script>
+                    (function(uwuout){
+                    var d = document,
+                        s = d.createElement('script'),
+                        l = d.currentScript || d.scripts[d.scripts.length - 1];
+                    s.settings = uwuout || {};
+                    s.src = "\/\/juvenilechoice.com\/bXXIV.sFdMG\/lp0hYOWmcT\/ReRm\/9quWZ\/UPlxkwPxTYcV1\/NXT\/QoxwMqDWEVtUN\/zAUN1zNTDcE_wuNcQl";
+                    s.async = true;
+                    s.referrerPolicy = 'no-referrer-when-downgrade';
+                    l.parentNode.insertBefore(s, l);
+                    })({})
+                    </script>
+                </div>
+            </section>
+        </main>
+
+        <!-- TASKS VIEW -->
+        <main id="tasksView" class="view">
+            <div class="page-bar">
+                <div class="page-bar-left">
+                    <button type="button" class="back-btn" onclick="goBack()">
+                        <i class="fa-solid fa-arrow-left"></i> Back
+                    </button>
+                    <div>
+                        <div class="page-title">Task Wall</div>
+                        <div class="page-sub">Complete tasks to earn free coins daily.</div>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-dark" style="padding:9px 14px;" onclick="openView('withdraw')">
+                    <i class="fa-solid fa-rocket text-cyan-400"></i> Go to Boost
+                </button>
+            </div>
+
+            <section class="section" style="margin-top: 8px;">
+                <div style="background: rgba(0, 212, 255, 0.08); border: 1px solid rgba(0, 212, 255, 0.3); border-radius: 20px; padding: 16px; margin-bottom: 16px;">
+                    <div style="font-size: 13px; font-weight: 800; color: #00d4ff; margin-bottom: 6px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-circle-question"></i> Earn Free Coins Instantly
+                    </div>
+                    <p style="font-size: 12px; color: #cbd5e1; line-height: 1.5; margin: 0;">
+                        Click <b>Start</b> on any task below, wait 10 seconds for the timer to complete, and <span style="color: #fbbf24; font-weight: bold;">+5 Coins</span> will be added to your account automatically!
+                    </p>
+                </div>
+
+                <div class="task-grid">
+                    <div class="task" onclick="startAdTask('Link Surf', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-link"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Link Surf</div>
+                            <div class="task-desc">Wait 10s • Earn coins for views</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                    <div class="task" onclick="startAdTask('Tap & Win', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Tap & Win</div>
+                            <div class="task-desc">Wait 10s • Quick follower task</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                    <div class="task" onclick="startAdTask('Site Visit', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Site Visit</div>
+                            <div class="task-desc">Wait 10s • Partner engagement</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                    <div class="task" onclick="startAdTask('Watch & Earn', '#', 5)">
+                        <div class="task-icon"><i class="fa-solid fa-video"></i></div>
+                        <div class="task-info">
+                            <div class="task-title">Watch & Earn</div>
+                            <div class="task-desc">Wait 10s • Daily engagement goal</div>
+                            <div class="task-reward"><i class="fa-solid fa-coins text-yellow-400"></i> +5 coins</div>
+                        </div>
+                        <button type="button" class="task-btn">Start</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- WITHDRAW / BOOST PORTAL VIEW -->
+        <main id="withdrawView" class="view">
+            <div class="page-bar">
+                <div class="page-bar-left">
+                    <button type="button" class="back-btn" onclick="goBack()">
+                        <i class="fa-solid fa-arrow-left"></i> Back
+                    </button>
+                    <div>
+                        <div class="page-title">Social Booster</div>
+                        <div class="page-sub">Select platform & boost your social profiles instantly.</div>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-dark" style="padding:9px 14px;" onclick="showWithdrawHistory()">
+                    <i class="fa-solid fa-receipt text-cyan-400"></i> Order History
+                </button>
+            </div>
+
+            <div class="boost-layout">
+                <div>
+                    <div class="card withdraw-balance">
+                        <div class="amount"><span id="withdrawBalance">0</span></div>
+                        <p>Available coins</p>
+                        <p class="text-xs text-yellow-400 mt-1 font-semibold" id="daily-limit-text">Followers Limit: 5 / 5 Left</p>
+                    </div>
+
+                    <div class="card">
+                        <!-- ADVANCED PLATFORM TABS -->
+                        <div class="section-title mb-3">Select Platform</div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4">
+                            <button type="button" onclick="filterPlatform('instagram', this)" class="platform-tab active bg-cyan-500/20 border border-cyan-500/50 py-2.5 rounded-xl text-xs font-bold text-white flex items-center justify-center gap-1.5 cursor-pointer transition">
+                                <i class="fa-brands fa-instagram text-pink-400"></i> Instagram
+                            </button>
+                            <button type="button" onclick="filterPlatform('tiktok', this)" class="platform-tab bg-slate-900 border border-slate-800 py-2.5 rounded-xl text-xs font-bold text-slate-400 flex items-center justify-center gap-1.5 cursor-pointer transition">
+                                <i class="fa-brands fa-tiktok text-white"></i> TikTok
+                            </button>
+                            <button type="button" onclick="filterPlatform('youtube', this)" class="platform-tab bg-slate-900 border border-slate-800 py-2.5 rounded-xl text-xs font-bold text-slate-400 flex items-center justify-center gap-1.5 cursor-pointer transition">
+                                <i class="fa-brands fa-youtube text-red-500"></i> YouTube
+                            </button>
+                            <button type="button" onclick="filterPlatform('twitter', this)" class="platform-tab bg-slate-900 border border-slate-800 py-2.5 rounded-xl text-xs font-bold text-slate-400 flex items-center justify-center gap-1.5 cursor-pointer transition">
+                                <i class="fa-brands fa-x-twitter text-cyan-400"></i> Twitter
+                            </button>
+                        </div>
+
+                        <div class="section-title">Select Boost Package</div>
+                        <div class="payout-grid" style="margin-top:12px">
+                            <!-- Instagram Packages -->
+                            <button type="button" class="payout selected" data-platform="instagram" onclick="selectPayout(this, 50, '300 Views')">
+                                <strong>300 Views</strong><span><i class="fa-solid fa-coins text-yellow-400"></i> 50 Coins (No Limit)</span>
+                            </button>
+                            <button type="button" class="payout" data-platform="instagram" onclick="selectPayout(this, 100, '600 Views')">
+                                <strong>600 Views</strong><span><i class="fa-solid fa-coins text-yellow-400"></i> 100 Coins (No Limit)</span>
+                            </button>
+                            <button type="button" class="payout" data-platform="instagram" onclick="selectPayout(this, 100, '50 Likes')">
+                                <strong>50 Likes</strong><span><i class="fa-solid fa-coins text-yellow-400"></i> 100 Coins (No Limit)</span>
+                            </button>
+                            <button type="button" class="payout" data-platform="instagram" onclick="selectPayout(this, 200, '100 Likes')">
+                                <strong>100 Likes</strong><span><i class="fa-solid fa-coins text-yellow-400"></i> 200 Coins (No Limit)</span>
+                            </button>
+                            <button type="button" class="payout" data-platform="instagram" onclick="selectPayout(this, 100, '25 Followers')">
+                                <strong>25 Followers</strong><span><i class="fa-solid fa-coins text-yellow-400"></i> 100 Coins (Limit: 5/day)</span>
+                            </button>
+
+                            <!-- TikTok Packages -->
+                            <button type="button" class="payout" data-platform="tiktok" style="display:none;" onclick="selectPayout(this, 100, 'TikTok 20 Likes')">
+                                <strong>TikTok 20 Likes</strong><span><i class="fa-solid fa-coins text-yellow-400"></i> 100 Coins (No Limit)</span>
+                            </button>
+
+                            <!-- YouTube Packages -->
+                            <button type="button" class="payout" data-platform="youtube" style="display:none;" onclick="selectPayout(this, 100, 'YouTube 500 Subscribers')">
+                                <strong>YouTube Subscribers</strong>
+                                <span class="text-[11px] font-semibold text-slate-300 mt-0.5">500 Subs</span>
+                                <span><i class="fa-solid fa-coins text-yellow-400"></i> 100 Coins (No Limit)</span>
+                            </button>
+                            <button type="button" class="payout" data-platform="youtube" style="display:none;" onclick="selectPayout(this, 100, 'YouTube 100 Views')">
+                                <strong>YouTube Video Views</strong>
+                                <span class="text-[11px] font-semibold text-slate-300 mt-0.5">100 Views</span>
+                                <span><i class="fa-solid fa-coins text-yellow-400"></i> 100 Coins (No Limit)</span>
+                            </button>
+
+                            <!-- Twitter Packages -->
+                            <button type="button" class="payout" data-platform="twitter" style="display:none;" onclick="selectPayout(this, 100, 'Twitter 500 Views')">
+                                <strong>Twitter 500 Views</strong><span><i class="fa-solid fa-coins text-yellow-400"></i> 100 Coins (No Limit)</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN ON DESKTOP: ORDER SUMMARY + SUBMIT FORM -->
+                <div class="card">
+                    <div class="section-title mb-3">Order Details</div>
+                    <div class="summary-box">
+                        <div class="summary-row">
+                            <span>Selected Package</span>
+                            <span id="summaryPackage">300 Views</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Coin Cost</span>
+                            <span id="summaryCost" style="color:#fbbf24;">50 Coins</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Balance Status</span>
+                            <span id="summaryStatus" style="color:#00d4ff;">Checking...</span>
+                        </div>
+                    </div>
+
+                    <label id="input-label" class="form-label" style="margin-top:4px;">Instagram Reel / Video Link</label>
+                    <input id="socialUsername" class="input" placeholder="https://www.instagram.com/reel/...">
+                    <button type="button" id="submitBoostBtn" class="btn full-btn" onclick="requestWithdrawal()">
+                        <i class="fa-solid fa-rocket"></i> Submit Boost Request
+                    </button>
+                    <p style="font-size:10px;color:#94a3b8;text-align:center;margin-top:12px;line-height:1.5">
+                        Boost orders are processed automatically within 30 minutes.
+                    </p>
+                </div>
+            </div>
+        </main>
+
+        <!-- PROFILE VIEW -->
+        <main id="profileView" class="view">
+            <div class="page-bar">
+                <div class="page-bar-left">
+                    <button type="button" class="back-btn" onclick="goBack()">
+                        <i class="fa-solid fa-arrow-left"></i> Back
+                    </button>
+                    <div>
+                        <div class="page-title">Profile</div>
+                        <div class="page-sub">Account and boosting settings</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-layout">
+                <div>
+                    <div class="card profile">
+                        <div class="avatar"><i class="fa-solid fa-user text-white"></i></div>
+                        <div class="profile-name" id="profileName">User</div>
+                        <div class="profile-email" id="profileEmail">user@example.com</div>
+                    </div>
+
+                    <div class="card">
+                        <div class="section-title" style="margin-bottom:12px">Account Stats</div>
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="stat-value text-yellow-400" id="profileCoins">0</div>
+                                <div class="stat-label">Coins</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value" id="profileTasks">0</div>
+                                <div class="stat-label">Tasks Done</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value" id="profileLimitDisplay">5 / 5</div>
+                                <div class="stat-label">Follower Limit</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card menu">
+                        <button type="button" onclick="showHistory()"><i class="fa-solid fa-clock-rotate-left"></i> Activity History</button>
+                        <button type="button" onclick="showWithdrawHistory()"><i class="fa-solid fa-receipt"></i> Boost Orders History</button>
+                        <button type="button" onclick="resetTaskLock()" class="text-amber-400"><i class="fa-solid fa-rotate-right"></i> Reset Stuck Task Error</button>
+                        <button type="button" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+                    </div>
+                </div>
+
+                <!-- FEEDBACK & SUPPORT WALL WITH SCREENSHOT UPLOAD -->
+                <div class="card space-y-3.5">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-yellow-500/20 text-yellow-400 rounded-2xl flex items-center justify-center text-xs border border-yellow-500/30">
+                            <i class="fa-solid fa-headset text-sm"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-extrabold text-xs md:text-sm text-white uppercase tracking-wider">Feedback & Support Wall</h4>
+                            <p class="text-[11px] text-slate-400">Report issues or send feedback with screenshot</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3 pt-1">
+                        <div>
+                            <label class="block text-xs font-medium text-slate-300 mb-1">Your Issue / Message</label>
+                            <textarea id="support-message" rows="4" placeholder="Describe your problem or feedback here..." class="w-full bg-slate-950 border border-slate-800 rounded-2xl p-3 text-xs md:text-sm focus:outline-none focus:border-yellow-500 text-slate-200"></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-300 mb-1">Attach Screenshot (Optional)</label>
+                            <input type="file" id="support-file" accept="image/*" class="w-full bg-slate-950 border border-slate-800 rounded-2xl p-3 text-xs text-slate-400 file:mr-3 file:py-1.5 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-indigo-600 file:text-white hover:file:bg-indigo-500 cursor-pointer">
+                        </div>
+                        <button type="button" onclick="submitSupportTicket()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white py-3 rounded-2xl text-xs md:text-sm font-bold transition shadow-md shadow-indigo-600/30 cursor-pointer">
+                            Submit Issue / Feedback
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- MOBILE BOTTOM NAVIGATION -->
+        <nav class="bottom-nav" aria-label="Mobile Navigation">
+            <button type="button" id="navHome" class="nav-btn active" onclick="openView('home')">
+                <i class="fa-solid fa-house"></i> Home
+            </button>
+            <button type="button" id="navWithdraw" class="nav-btn" onclick="openView('withdraw')">
+                <i class="fa-solid fa-wallet"></i> Boost
+            </button>
+            <button type="button" id="navTasks" class="nav-btn" onclick="openView('tasks')">
+                <i class="fa-solid fa-list-check"></i> Tasks
+            </button>
+            <button type="button" id="navProfile" class="nav-btn" onclick="openView('profile')">
+                <i class="fa-solid fa-user"></i> Profile
+            </button>
+        </nav>
+    </div>
+
+    <!-- TASK TIMER MODAL -->
+    <div id="timerModal" class="modal-wrap">
+        <div class="modal">
+            <div class="modal-head">
+                <div class="modal-head-left">
+                    <button type="button" class="back-btn" style="padding:6px 10px;font-size:11px;" onclick="cancelTask()">
+                        <i class="fa-solid fa-arrow-left"></i> Back
+                    </button>
+                    <div class="modal-title" id="timerTitle">Activity</div>
+                </div>
+                <button type="button" class="close" onclick="cancelTask()" aria-label="Cancel task"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="timer" id="timer">10</div>
+            <div class="timer-text" id="modalDesc">Please wait for the activity timer to finish (10s).</div>
+            <button type="button" id="timerCancel" class="btn full-btn mt-4" onclick="cancelTask()">
+                <i class="fa-solid fa-arrow-left"></i> Back / Cancel
+            </button>
+        </div>
+    </div>
+
+    <!-- REWARD POPUP MODAL -->
+    <div id="reward-popup" class="modal-wrap">
+        <div class="modal text-center space-y-3">
+            <div class="w-16 h-16 bg-gradient-to-tr from-yellow-500 to-amber-500 text-slate-950 rounded-2xl flex items-center justify-center mx-auto text-xl font-black shadow-lg shadow-yellow-500/30">
+                <i class="fa-solid fa-coins text-white"></i>
+            </div>
+            <div class="space-y-1">
+                <h3 class="text-base font-extrabold text-white">Reward Claimed!</h3>
+                <p id="reward-msg" class="text-xs text-slate-300">Successfully added coins.</p>
+            </div>
+            <button type="button" onclick="closeRewardPopup()" class="btn full-btn">
+                <i class="fa-solid fa-arrow-left"></i> Back & Continue
+            </button>
+        </div>
+    </div>
+
+    <!-- INFO / HISTORY MODAL -->
+    <div id="infoModal" class="modal-wrap">
+        <div class="modal">
+            <div class="modal-head">
+                <div class="modal-head-left">
+                    <button type="button" class="back-btn" style="padding:6px 10px;font-size:11px;" onclick="closeModal('infoModal')">
+                        <i class="fa-solid fa-arrow-left"></i> Back
+                    </button>
+                    <div class="modal-title" id="infoTitle">Information</div>
+                </div>
+                <button type="button" class="close" onclick="closeModal('infoModal')" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="infoContent" style="margin-top:12px;color:#cbd5e1;font-size:12px;line-height:1.7;text-align:left;"></div>
+            <button type="button" class="btn full-btn mt-4" onclick="closeModal('infoModal')">
+                <i class="fa-solid fa-arrow-left"></i> Back
+            </button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <!-- FIREBASE & APP SCRIPT -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
+        import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged, browserLocalPersistence, setPersistence } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
+        import { getDatabase, ref, runTransaction, push, onValue, get, update } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAzNMsQz4E7xHFD1QGOU7k3CxSNY7HbqsY",
+            authDomain: "instabootsdaily.firebaseapp.com",
+            projectId: "instabootsdaily",
+            storageBucket: "instabootsdaily.firebasestorage.app",
+            messagingSenderId: "1006605113140",
+            appId: "1:1006605113140:web:5e5bc6aa04a70bfea5b761",
+            measurementId: "G-N8QZWRZB19"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getDatabase(app);
+
+        const activeTaskTime = localStorage.getItem('active_task_running');
+        const nowTime = new Date().getTime();
+        if (activeTaskTime && (nowTime - parseInt(activeTaskTime) > 11000)) {
+            localStorage.removeItem('active_task_running');
+        }
+
+        let userCoins = 0;
+        let currentUid = null;
+        let currentUserEmail = "";
+        let dailyCompletedTasks = 0;
+        let dailyWithdrawalsCount = 0;
+        let dailyBonusCount = 0;
+        let dailyBonusClaimed = false;
+        let isClaiming = false;
+        let isSubmitting = false;
+        let taskTimer = null;
+        let currentTask = null;
+        let selectedPayout = { coins: 50, title: "300 Views" };
+        let userDataListener = null;
+
+        // NAVIGATION HISTORY STACK FOR BACK BUTTONS
+        let currentView = 'home';
+        let viewHistory = ['home'];
+
+        // HILLTOP ADS DIRECT LINK (Opens on every task click & every 5 tasks)
+        const hilltopDirectLink = "https://affectionatestorage.com/b-3YV.0gPY3CpCv/bnmsVlJeZnD-0/3yN/TSUL0CMtDqcR3DLITMcW1dNYT/QywpOgD_ES";
+
+        // HAMBURGER DRAWER CONTROLS
+        window.openDrawer = function() {
+            document.getElementById('drawerBackdrop').classList.add('show');
+            document.getElementById('appDrawer').classList.add('show');
+        };
+        window.closeDrawer = function() {
+            document.getElementById('drawerBackdrop').classList.remove('show');
+            document.getElementById('appDrawer').classList.remove('show');
+        };
+
+        // PASSWORD VISIBILITY TOGGLE
+        window.togglePass = function(inputId, btn) {
+            const inp = document.getElementById(inputId);
+            const icon = btn.querySelector('i');
+            if (inp.type === 'password') {
+                inp.type = 'text';
+                icon.classList.remove('fa-eye');
+                icon.classList.add('fa-eye-slash');
+            } else {
+                inp.type = 'password';
+                icon.classList.remove('fa-eye-slash');
+                icon.classList.add('fa-eye');
+            }
+        };
+
+        function updateOrderSummary() {
+            const pkgEl = document.getElementById('summaryPackage');
+            const costEl = document.getElementById('summaryCost');
+            const statusEl = document.getElementById('summaryStatus');
+            if (pkgEl) pkgEl.textContent = selectedPayout.title;
+            if (costEl) costEl.textContent = `${selectedPayout.coins} Coins`;
+            if (statusEl) {
+                if (userCoins >= selectedPayout.coins) {
+                    statusEl.textContent = `Ready (${userCoins} coins available)`;
+                    statusEl.style.color = '#22c55e';
+                } else {
+                    const need = selectedPayout.coins - userCoins;
+                    statusEl.textContent = `Need ${need} more coins`;
+                    statusEl.style.color = '#fbbf24';
+                }
+            }
+        }
+
+        // VIEW SWITCHING WITH HISTORY & BROWSER BACK SUPPORT
+        function renderView(viewName) {
+            currentView = viewName;
+            document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+            document.querySelectorAll('.nav-btn, .dnav-btn, .drawer-item').forEach(b => b.classList.remove('active'));
+
+            const targetView = document.getElementById(viewName + 'View');
+            if (targetView) targetView.classList.add('active');
+
+            const cap = viewName.charAt(0).toUpperCase() + viewName.slice(1);
+            const mobileNav = document.getElementById('nav' + cap);
+            const desktopNav = document.getElementById('dnav' + cap);
+            const drawerNav = document.getElementById('drawer' + cap);
+            if (mobileNav) mobileNav.classList.add('active');
+            if (desktopNav) desktopNav.classList.add('active');
+            if (drawerNav) drawerNav.classList.add('active');
+
+            const topBackBtn = document.getElementById('topBackBtn');
+            if (topBackBtn) {
+                if (viewName === 'home') topBackBtn.classList.remove('visible');
+                else topBackBtn.classList.add('visible');
+            }
+
+            updateOrderSummary();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        window.openView = function(viewName, skipHistory = false) {
+            if (!skipHistory && viewName !== currentView) {
+                viewHistory.push(viewName);
+                try {
+                    window.history.pushState({ view: viewName }, "", "#" + viewName);
+                } catch (e) {}
+            }
+            renderView(viewName);
+        };
+
+        window.goBack = function() {
+            // 1. Close open modals or drawer first
+            if (document.getElementById('appDrawer').classList.contains('show')) {
+                closeDrawer();
+                return;
+            }
+            if (document.getElementById('infoModal').classList.contains('show')) {
+                closeModal('infoModal');
+                return;
+            }
+            if (document.getElementById('reward-popup').classList.contains('show')) {
+                closeRewardPopup();
+                return;
+            }
+            if (document.getElementById('timerModal').classList.contains('show')) {
+                cancelTask();
+                return;
+            }
+
+            // 2. Navigate back in view history stack
+            if (viewHistory.length > 1) {
+                viewHistory.pop();
+                const prev = viewHistory[viewHistory.length - 1] || 'home';
+                renderView(prev);
+            } else if (currentView !== 'home') {
+                viewHistory = ['home'];
+                renderView('home');
+            }
+        };
+
+        // Sync with Android / Browser Back button
+        window.addEventListener('popstate', (event) => {
+            if (document.getElementById('appDrawer').classList.contains('show')) {
+                closeDrawer();
+                return;
+            }
+            if (document.getElementById('infoModal').classList.contains('show')) {
+                closeModal('infoModal');
+                return;
+            }
+            if (document.getElementById('reward-popup').classList.contains('show')) {
+                closeRewardPopup();
+                return;
+            }
+            const target = (event.state && event.state.view) ? event.state.view : 'home';
+            if (viewHistory.length > 1) viewHistory.pop();
+            renderView(target);
+        });
+
+        // Keyboard support (Escape closes modals/drawer, Enter submits)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                if (document.getElementById('appDrawer').classList.contains('show')) closeDrawer();
+                else if (document.getElementById('infoModal').classList.contains('show')) closeModal('infoModal');
+                else if (document.getElementById('reward-popup').classList.contains('show')) closeRewardPopup();
+            }
+        });
+
+        // AUTH TAB SWITCHING FUNCTION
+        window.switchAuthTab = function(tabName, btn) {
+            document.querySelectorAll('.auth-tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.auth-form').forEach(f => f.classList.remove('active'));
+            if (btn) btn.classList.add('active');
+            document.getElementById(tabName + 'Form').classList.add('active');
+            document.getElementById('authError').classList.add('hidden');
+        };
+
+        // LOGIN HANDLER
+        window.handleLogin = async function() {
+            const email = document.getElementById('loginEmail').value.trim();
+            const pass = document.getElementById('loginPassword').value.trim();
+            const errBox = document.getElementById('authError');
+            const btn = document.getElementById('loginSubmitBtn');
+            errBox.classList.add('hidden');
+
+            if (!email || !pass) {
+                errBox.textContent = "Please enter email and password.";
+                errBox.classList.remove('hidden');
+                return;
+            }
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Logging in...';
+            try {
+                await signInWithEmailAndPassword(auth, email, pass);
+            } catch (err) {
+                errBox.textContent = err.message;
+                errBox.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-right-to-bracket"></i> Login';
+            }
+        };
+
+        // REGISTER HANDLER
+        window.handleRegister = async function() {
+            const name = document.getElementById('registerName').value.trim();
+            const email = document.getElementById('registerEmail').value.trim();
+            const pass = document.getElementById('registerPassword').value.trim();
+            const errBox = document.getElementById('authError');
+            const btn = document.getElementById('registerSubmitBtn');
+            errBox.classList.add('hidden');
+
+            if (!name || !email || !pass) {
+                errBox.textContent = "Please fill in all fields.";
+                errBox.classList.remove('hidden');
+                return;
+            }
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Creating account...';
+            try {
+                const cred = await createUserWithEmailAndPassword(auth, email, pass);
+                const refParam = localStorage.getItem('insta_referrer');
+                const todayStr = new Date().toDateString();
+                const initialData = {
+                    name: name,
+                    email: email,
+                    coins: 0,
+                    dailyCompletedTasks: 0,
+                    dailyWithdrawalsCount: 0,
+                    bonusCount: 0,
+                    dailyBonusClaimed: false,
+                    lastResetDate: todayStr,
+                    referredBy: refParam || ""
+                };
+                await update(ref(db, 'users/' + cred.user.uid), initialData);
+            } catch (err) {
+                errBox.textContent = err.message;
+                errBox.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-user-plus"></i> Create Account';
+            }
+        };
+
+        // Enter key triggers login / register / boost
+        document.getElementById('loginPassword').addEventListener('keydown', (e) => { if (e.key === 'Enter') handleLogin(); });
+        document.getElementById('registerPassword').addEventListener('keydown', (e) => { if (e.key === 'Enter') handleRegister(); });
+        document.getElementById('socialUsername').addEventListener('keydown', (e) => { if (e.key === 'Enter') requestWithdrawal(); });
+
+        window.logout = function() {
+            signOut(auth);
+        };
+
+        // START TASK LOGIC & SAFE POPUP OPENING
+        window.startAdTask = function(taskName, adUrl, reward) {
+            const activeTaskTime = localStorage.getItem('active_task_running');
+            const nowTime = new Date().getTime();
+
+            if (activeTaskTime && (nowTime - parseInt(activeTaskTime) > 11000)) {
+                localStorage.removeItem('active_task_running');
+            }
+
+            const currentActiveCheck = localStorage.getItem('active_task_running');
+            if (currentActiveCheck) {
+                toast("Another task is already running! Please wait 10s.");
+                return;
+            }
+
+            if (currentTask) {
+                toast("An activity is already running");
+                return;
+            }
+
+            // Safe popup opening for ad link in new tab
+            if (hilltopDirectLink) {
+                const newWindow = window.open(hilltopDirectLink, '_blank', 'noopener,noreferrer');
+                if (newWindow) {
+                    newWindow.opener = null;
+                }
+            }
+
+            localStorage.setItem('active_task_running', nowTime);
+            currentTask = { title: taskName, reward: reward };
+            document.getElementById("timerTitle").textContent = taskName;
+            document.getElementById("timerModal").classList.add("show");
+
+            let timeLeft = 10;
+            document.getElementById("timer").textContent = timeLeft;
+
+            taskTimer = setInterval(() => {
+                timeLeft--;
+                document.getElementById("timer").textContent = timeLeft;
+                if (timeLeft <= 0) {
+                    clearInterval(taskTimer);
+                    taskTimer = null;
+                    localStorage.removeItem('active_task_running');
+                    document.getElementById("timerModal").classList.remove("show");
+
+                    userCoins += reward;
+                    dailyCompletedTasks += 1;
+                    window.updateCoinDisplay();
+
+                    const todayStr = new Date().toDateString();
+                    if (currentUid) {
+                        update(ref(db, 'users/' + currentUid), {
+                            coins: userCoins,
+                            dailyCompletedTasks: dailyCompletedTasks,
+                            lastResetDate: todayStr
+                        });
+                        push(ref(db, 'users/' + currentUid + '/history'), {
+                            title: taskName, detail: `+${reward} Coins Earned`, status: "Completed", timestamp: new Date().toISOString()
+                        });
+                    }
+
+                    // POPUNDER / DIRECT LINK EVERY 5 TASKS COMPLETE
+                    if (dailyCompletedTasks > 0 && dailyCompletedTasks % 5 === 0) {
+                        if (hilltopDirectLink) {
+                            const popWindow = window.open(hilltopDirectLink, '_blank', 'noopener,noreferrer');
+                            if (popWindow) {
+                                popWindow.opener = null;
+                            }
+                        }
+                    }
+
+                    document.getElementById('reward-msg').innerHTML = `Successfully added <span class="text-yellow-400 font-bold">+${reward} Coins</span>.`;
+                    document.getElementById('reward-popup').classList.add('show');
+                    currentTask = null;
+                }
+            }, 1000);
+        };
+
+        window.cancelTask = function() {
+            if (taskTimer) clearInterval(taskTimer);
+            taskTimer = null;
+            currentTask = null;
+            localStorage.removeItem('active_task_running');
+            document.getElementById("timerModal").classList.remove("show");
+            toast("Activity cancelled");
+        };
+
+        window.resetTaskLock = function() {
+            localStorage.removeItem('active_task_running');
+            if (taskTimer) clearInterval(taskTimer);
+            taskTimer = null;
+            currentTask = null;
+            document.getElementById("timerModal").classList.remove("show");
+            toast("Task lock successfully reset!");
+        };
+
+        window.claimDaily100Bonus = function() {
+            if (dailyBonusClaimed || isClaiming) return;
+            if (dailyCompletedTasks >= 100) {
+                isClaiming = true;
+                dailyBonusClaimed = true;
+                userCoins += 250;
+                dailyBonusCount += 1;
+                window.updateCoinDisplay();
+
+                const todayStr = new Date().toDateString();
+                if (currentUid) {
+                    update(ref(db, 'users/' + currentUid), { coins: userCoins, dailyBonusClaimed: true, bonusCount: dailyBonusCount, lastResetDate: todayStr });
+                    push(ref(db, 'users/' + currentUid + '/history'), {
+                        title: "100 Tasks Milestone", detail: "+250 Bonus Coins", status: "Completed", timestamp: new Date().toISOString()
+                    });
+                }
+                document.getElementById('reward-msg').innerHTML = `Successfully claimed <span class="text-yellow-400 font-bold">+250 Bonus Coins</span> for 100 tasks!`;
+                document.getElementById('reward-popup').classList.add('show');
+                isClaiming = false;
+            }
+        };
+
+        window.closeRewardPopup = function() {
+            document.getElementById('reward-popup').classList.remove('show');
+        };
+
+        window.filterPlatform = function(platform, btn) {
+            document.querySelectorAll('.platform-tab').forEach(t => {
+                t.classList.remove('active', 'bg-cyan-500/20', 'border-cyan-500/50', 'text-white');
+                t.classList.add('bg-slate-900', 'border-slate-800', 'text-slate-400');
+            });
+            btn.classList.add('active', 'bg-cyan-500/20', 'border-cyan-500/50', 'text-white');
+            btn.classList.remove('bg-slate-900', 'border-slate-800', 'text-slate-400');
+
+            document.querySelectorAll('.payout').forEach(p => {
+                if (p.getAttribute('data-platform') === platform) {
+                    p.style.display = 'block';
+                } else {
+                    p.style.display = 'none';
+                }
+            });
+
+            const firstVisible = document.querySelector(`.payout[data-platform="${platform}"]`);
+            if (firstVisible) firstVisible.click();
+        };
+
+        setPersistence(auth, browserLocalPersistence).catch((error) => console.error(error));
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const refParam = urlParams.get('ref');
+        if (refParam) localStorage.setItem('insta_referrer', refParam);
+
+        // FIXED AUTH STATE LISTENER TO PREVENT FLICKER ON BACK BUTTON
+        onAuthStateChanged(auth, (user) => {
+            const authScreen = document.getElementById('authScreen');
+            const appScreen = document.getElementById('app');
+
+            if (user) {
+                currentUid = user.uid;
+                currentUserEmail = user.email || "";
+                authScreen.style.display = 'none';
+                appScreen.style.display = 'block';
+                setupRealtimeUserData(user.uid);
+            } else {
+                currentUid = null;
+                if (userDataListener) userDataListener();
+                appScreen.style.display = 'none';
+                authScreen.style.display = 'flex';
+            }
+        });
+
+        function setupRealtimeUserData(uid) {
+            const userRef = ref(db, 'users/' + uid);
+            userDataListener = onValue(userRef, (snapshot) => {
+                if (snapshot.exists()) {
+                    const data = snapshot.val();
+                    userCoins = data.coins || 0;
+                    dailyCompletedTasks = data.dailyCompletedTasks || 0;
+                    dailyWithdrawalsCount = data.dailyWithdrawalsCount || 0;
+                    dailyBonusCount = data.bonusCount || 0;
+                    dailyBonusClaimed = data.dailyBonusClaimed || false;
+
+                    const todayStr = new Date().toDateString();
+                    if (data.lastResetDate !== todayStr) {
+                        dailyCompletedTasks = 0;
+                        dailyWithdrawalsCount = 0;
+                        dailyBonusClaimed = false;
+                        update(userRef, {
+                            dailyCompletedTasks: 0,
+                            dailyWithdrawalsCount: 0,
+                            dailyBonusClaimed: false,
+                            lastResetDate: todayStr
+                        });
+                    }
+
+                    document.getElementById('profileName').textContent = data.name || "User";
+                    document.getElementById('profileEmail').textContent = data.email || currentUserEmail;
+                    window.updateCoinDisplay();
+                }
+            });
+        }
+
+        window.updateCoinDisplay = function() {
+            document.getElementById("balance").textContent = userCoins;
+            document.getElementById("topCoins").textContent = userCoins;
+            document.getElementById("withdrawBalance").textContent = userCoins;
+            document.getElementById("profileCoins").textContent = userCoins;
+            document.getElementById("tasksDone").textContent = dailyCompletedTasks;
+            document.getElementById("todayCount").textContent = dailyCompletedTasks;
+            document.getElementById("profileTasks").textContent = dailyCompletedTasks;
+            document.getElementById("bonusCount").textContent = dailyBonusCount;
+            document.getElementById("profileLimitDisplay").textContent = `${5 - dailyWithdrawalsCount} / 5`;
+            document.getElementById("daily-limit-text").textContent = `Followers Limit: ${5 - dailyWithdrawalsCount} / 5 Left`;
+            document.getElementById("task-counter-text").textContent = `Completed Today: ${dailyCompletedTasks}`;
+
+            const percent = Math.min(Math.round((dailyCompletedTasks / 100) * 100), 100);
+            document.getElementById("progressPercent").textContent = percent + "%";
+            document.getElementById("progressFill").style.width = percent + "%";
+
+            const claimBtn = document.getElementById("claim-100-btn");
+            if (dailyCompletedTasks >= 100 && !dailyBonusClaimed) {
+                claimBtn.disabled = false;
+                claimBtn.classList.remove("bg-slate-800", "text-slate-400", "cursor-not-allowed");
+                claimBtn.classList.add("bg-gradient-to-r", "from-yellow-500", "to-amber-500", "text-slate-950", "cursor-pointer", "shadow-lg", "shadow-yellow-500/30");
+                claimBtn.textContent = "Claim +250 Bonus Coins!";
+            } else if (dailyBonusClaimed) {
+                claimBtn.disabled = true;
+                claimBtn.classList.add("bg-slate-800", "text-slate-400", "cursor-not-allowed");
+                claimBtn.classList.remove("bg-gradient-to-r", "from-yellow-500", "to-amber-500", "text-slate-950");
+                claimBtn.textContent = "Bonus Claimed Today!";
+            } else {
+                claimBtn.disabled = true;
+                claimBtn.classList.add("bg-slate-800", "text-slate-400", "cursor-not-allowed");
+                claimBtn.textContent = `Complete 100 Tasks to Claim (${dailyCompletedTasks}/100)`;
+            }
+            updateOrderSummary();
+        };
+
+        window.selectPayout = function(button, coins, title) {
+            document.querySelectorAll(".payout").forEach(x => x.classList.remove("selected"));
+            button.classList.add("selected");
+            selectedPayout = { coins: coins, title: title };
+
+            const inputField = document.getElementById('socialUsername');
+            const inputLabel = document.getElementById('input-label');
+            if (title.includes('Followers')) {
+                inputLabel.innerText = "Instagram Username";
+                inputField.placeholder = "@your_username";
+            } else if (title.includes('Twitter')) {
+                inputLabel.innerText = "X (Twitter) Post Link";
+                inputField.placeholder = "https://x.com/... or https://twitter.com/...";
+            } else if (title.includes('TikTok')) {
+                inputLabel.innerText = "TikTok Video Link";
+                inputField.placeholder = "https://www.tiktok.com/@user/video/...";
+            } else if (title.includes('YouTube')) {
+                inputLabel.innerText = "YouTube Video / Channel Link";
+                inputField.placeholder = "https://www.youtube.com/watch?v=... or @channel";
+            } else {
+                inputLabel.innerText = "Instagram Reel / Video Link";
+                inputField.placeholder = "https://www.instagram.com/reel/...";
+            }
+            updateOrderSummary();
+            toast(title + " selected");
+        };
+
+        window.requestWithdrawal = function() {
+            if (isSubmitting) return;
+            const handle = document.getElementById('socialUsername').value.trim();
+            const isFollower = selectedPayout.title.includes('Followers');
+            const isTwitter = selectedPayout.title.includes('Twitter');
+            const isTikTok = selectedPayout.title.includes('TikTok');
+            const isYouTube = selectedPayout.title.includes('YouTube');
+
+            if (!handle) {
+                toast("Please enter your link or username first.");
+                return;
+            }
+
+            if (isFollower) {
+                if (handle.includes('http://') || handle.includes('https://')) {
+                    toast("Please enter a valid Instagram username (e.g., @username), not a link.");
+                    return;
+                }
+            } else if (isTwitter) {
+                if (!handle.includes('twitter.com') && !handle.includes('x.com')) {
+                    toast("Please enter a valid X (Twitter) post link (twitter.com or x.com).");
+                    return;
+                }
+            } else if (isTikTok) {
+                if (!handle.includes('tiktok.com')) {
+                    toast("Please enter a valid TikTok video link (tiktok.com).");
+                    return;
+                }
+            } else if (isYouTube) {
+                if (!handle.includes('youtube.com') && !handle.includes('youtu.be')) {
+                    toast("Please enter a valid YouTube link (youtube.com or youtu.be).");
+                    return;
+                }
+            } else {
+                if (!handle.includes('instagram.com')) {
+                    toast("Please enter a valid Instagram link.");
+                    return;
+                }
+            }
+
+            isSubmitting = true;
+            const submitBtn = document.getElementById('submitBoostBtn');
+            submitBtn.disabled = true;
+            submitBtn.style.opacity = "0.6";
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting...';
+
+            const userRefNode = ref(db, 'users/' + currentUid);
+
+            runTransaction(userRefNode, (userData) => {
+                if (!userData) return userData;
+
+                const currentCoins = userData.coins || 0;
+                const todayStr = new Date().toDateString();
+
+                if (userData.lastResetDate !== todayStr) {
+                    userData.dailyWithdrawalsCount = 0;
+                    userData.lastResetDate = todayStr;
+                }
+
+                if (isFollower && (userData.dailyWithdrawalsCount || 0) >= 5) {
+                    return;
+                }
+                if (currentCoins < selectedPayout.coins) {
+                    return;
+                }
+
+                userData.coins = currentCoins - selectedPayout.coins;
+                if (isFollower) {
+                    userData.dailyWithdrawalsCount = (userData.dailyWithdrawalsCount || 0) + 1;
+                }
+
+                return userData;
+            }).then((result) => {
+                if (result.committed) {
+                    const freshData = result.snapshot.val();
+                    if (freshData.referredBy && !freshData.referralBonusCredited) {
+                        const referrerId = freshData.referredBy;
+                        const referrerRef = ref(db, 'users/' + referrerId);
+                        get(referrerRef).then((refSnapshot) => {
+                            if (refSnapshot.exists()) {
+                                const refData = refSnapshot.val();
+                                update(referrerRef, { coins: (refData.coins || 0) + 50 });
+                                push(ref(db, 'users/' + referrerId + '/history'), {
+                                    title: "Referral Bonus", detail: "+50 Coins from referral boost", status: "Completed", timestamp: new Date().toISOString()
+                                });
+                            }
+                        });
+                        update(userRefNode, { referralBonusCredited: true });
+                    }
+
+                    push(ref(db, 'withdrawals'), {
+                        uid: currentUid, email: currentUserEmail, payoutOption: selectedPayout.title, target: handle, timestamp: new Date().toISOString(), status: "Pending"
+                    });
+                    push(ref(db, 'users/' + currentUid + '/history'), {
+                        title: `Boost Order (${selectedPayout.title})`, detail: handle, status: "Pending", timestamp: new Date().toISOString()
+                    });
+
+                    document.getElementById('socialUsername').value = "";
+                    toast("Boost request submitted successfully!");
+                } else {
+                    toast("Boost failed: Insufficient coins or daily limit reached!");
+                }
+                resetSubmittingState();
+            }).catch((error) => {
+                console.error(error);
+                toast("An error occurred. Please try again.");
+                resetSubmittingState();
+            });
+        };
+
+        function resetSubmittingState() {
+            isSubmitting = false;
+            const submitBtn = document.getElementById('submitBoostBtn');
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.style.opacity = "1";
+                submitBtn.innerHTML = '<i class="fa-solid fa-rocket"></i> Submit Boost Request';
+            }
+        }
+
+        window.shareReferralLink = function() {
+            const refLink = window.location.origin + window.location.pathname + "?ref=" + currentUid;
+            const shareText = `🚀 Join Grow Global Social to grow your Instagram, TikTok, YouTube & Twitter Profiles!`;
+
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Grow Global Social',
+                    text: shareText,
+                    url: refLink
+                }).catch(() => {});
+            } else {
+                const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText + "\n\n" + refLink)}`;
+                window.open(whatsappUrl, '_blank');
+            }
+        };
+
+        window.copyReferralLink = function() {
+            const refLink = window.location.origin + window.location.pathname + "?ref=" + currentUid;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(refLink).then(() => {
+                    toast("Referral link copied!");
+                }).catch(() => toast("Could not copy link."));
+            } else {
+                const tmp = document.createElement('input');
+                tmp.value = refLink;
+                document.body.appendChild(tmp);
+                tmp.select();
+                document.execCommand('copy');
+                document.body.removeChild(tmp);
+                toast("Referral link copied!");
+            }
+        };
+
+        window.submitSupportTicket = function() {
+            const msg = document.getElementById('support-message').value.trim();
+            const fileInput = document.getElementById('support-file');
+
+            if (!msg) {
+                toast("Please write your issue or feedback first.");
+                return;
+            }
+
+            if (fileInput.files && fileInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    saveTicketToFirebase(msg, e.target.result);
+                };
+                reader.readAsDataURL(fileInput.files[0]);
+            } else {
+                saveTicketToFirebase(msg, "");
+            }
+        };
+
+        function saveTicketToFirebase(msg, imageUrl) {
+            if (currentUid) {
+                push(ref(db, 'support_tickets'), {
+                    uid: currentUid, email: currentUserEmail, message: msg, screenshot: imageUrl, timestamp: new Date().toISOString(), status: "Submitted"
+                });
+                push(ref(db, 'users/' + currentUid + '/history'), {
+                    title: "Support Ticket", detail: "Issue submitted with screenshot", status: "Received", timestamp: new Date().toISOString()
+                });
+            }
+            toast("Your issue/feedback has been submitted!");
+            document.getElementById('support-message').value = "";
+            document.getElementById('support-file').value = "";
+        }
+
+        window.showHistory = function() {
+            if (!currentUid) return;
+            get(ref(db, 'users/' + currentUid + '/history')).then((snapshot) => {
+                let items = [];
+                if (snapshot.exists()) {
+                    snapshot.forEach((child) => { items.push(child.val()); });
+                }
+                items.reverse();
+                let html = "";
+                if (items.length > 0) {
+                    items.forEach((item) => {
+                        let displayStatus = item.status;
+                        if (item.status === 'Pending' && item.timestamp) {
+                            const diffMinutes = (new Date().getTime() - new Date(item.timestamp).getTime()) / (1000 * 60);
+                            if (diffMinutes >= 30) displayStatus = 'Success';
+                        }
+                        html += `<div style="padding:10px 0; border-bottom:1px solid rgba(255,255,255,.08); text-align:left;">
+                            <strong style="color:#f8fafc;">${item.title}</strong>
+                            <div style="color:#fbbf24;font-size:11px;word-break:break-all;">${item.detail}</div>
+                            <span style="color:#22c55e;font-size:10px;font-weight:700;">${displayStatus}</span>
+                        </div>`;
+                    });
+                } else {
+                    html = `<div class="empty">No activity history yet.</div>`;
+                }
+                openInfo("Activity History", html);
+            });
+        };
+
+        window.showWithdrawHistory = function() {
+            if (!currentUid) return;
+            get(ref(db, 'users/' + currentUid + '/history')).then((snapshot) => {
+                let items = [];
+                if (snapshot.exists()) {
+                    snapshot.forEach((child) => {
+                        const val = child.val();
+                        if (val.title && val.title.includes('Boost Order')) items.push(val);
+                    });
+                }
+                items.reverse();
+                let html = "";
+                if (items.length > 0) {
+                    items.forEach((item) => {
+                        let displayStatus = item.status;
+                        if (item.status === 'Pending' && item.timestamp) {
+                            const diffMinutes = (new Date().getTime() - new Date(item.timestamp).getTime()) / (1000 * 60);
+                            if (diffMinutes >= 30) displayStatus = 'Success';
+                        }
+                        html += `<div style="padding:10px 0; border-bottom:1px solid rgba(255,255,255,.08); text-align:left;">
+                            <strong style="color:#f8fafc;">${item.title}</strong>
+                            <div style="color:#fbbf24;font-size:11px;word-break:break-all;">${item.detail}</div>
+                            <span style="color:#22c55e;font-size:10px;font-weight:700;">${displayStatus} (Auto complete in 30m)</span>
+                        </div>`;
+                    });
+                } else {
+                    html = `<div class="empty">No boost orders yet.</div>`;
+                }
+                openInfo("Boost Orders History", html);
+            });
+        };
+
+        window.closeModal = function(id) { document.getElementById(id).classList.remove("show"); };
+        window.openInfo = function(title, content) {
+            document.getElementById("infoTitle").textContent = title;
+            document.getElementById("infoContent").innerHTML = content;
+            document.getElementById("infoModal").classList.add("show");
+        };
+
+        let toastTimer;
+        function toast(message) {
+            const el = document.getElementById("toast");
+            el.textContent = message;
+            el.classList.add("show");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => { el.classList.remove("show"); }, 2400);
+        }
+
+        // Initial summary sync
+        updateOrderSummary();
+    </script>
+</body>
+</html>

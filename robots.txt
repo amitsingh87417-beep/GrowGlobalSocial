@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://growglobalsocial.vercel.app/sitemap.xml
