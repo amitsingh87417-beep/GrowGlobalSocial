@@ -202,7 +202,7 @@
         }
         @media(min-width: 768px) {
           .app {
-            max-width: 760px;padding-bottom: 44px;
+            max-width: 760px;padding-bottom: 96px;
             border-left: 1px solid rgba(255,255,255,0.06);
             border-right: 1px solid rgba(255,255,255,0.06);
             box-shadow: 0 0 60px rgba(0,0,0,0.45);
@@ -383,15 +383,17 @@
 
         .ad-box{min-height:75px;display:flex;align-items:center;justify-content:center;border-radius:16px;border:1px dashed rgba(255,255,255,.12);color:#64748b;font-size:11px;background:rgba(255,255,255,.02);overflow:hidden;padding:10px;}
 
-        /* MOBILE BOTTOM NAV */
+        /* FIXED BOTTOM NAV — ALWAYS AT BOTTOM ON MOBILE, TABLET & DESKTOP */
         .bottom-nav{
           position:fixed;left:50%;transform:translateX(-50%);bottom:0;z-index:90;
-          width:100%;max-width:560px;padding:8px 12px;display:grid;grid-template-columns:repeat(4,1fr);
-          gap:6px;border-radius:18px 18px 0 0;background:rgba(6,9,19,0.97);backdrop-filter:blur(28px);
-          -webkit-backdrop-filter:blur(28px);border-top:1px solid rgba(255,255,255,0.12);
+          width:100%;max-width:560px;padding:9px 14px;display:grid;grid-template-columns:repeat(4,1fr);
+          gap:8px;border-radius:20px 20px 0 0;background:rgba(6,9,19,0.97);backdrop-filter:blur(28px);
+          -webkit-backdrop-filter:blur(28px);border-top:1px solid rgba(255,255,255,0.14);
+          border-left:1px solid rgba(255,255,255,0.08);border-right:1px solid rgba(255,255,255,0.08);
           box-shadow:0 -10px 30px rgba(0,0,0,0.85);
         }
-        @media(min-width: 768px) { .bottom-nav { display: none; } }
+        @media(min-width: 768px) { .bottom-nav { max-width: 760px; padding:10px 20px; } }
+        @media(min-width: 1024px) { .bottom-nav { max-width: 1180px; padding:10px 28px; } }
         .nav-btn{
           border:0;background:transparent;color:#94a3b8;padding:7px 4px;border-radius:13px;
           font-size:10px;font-weight:700;cursor:pointer;transition:.2s;
@@ -454,7 +456,7 @@
         .timer-text{text-align:center;color:var(--muted);font-size:12px;line-height:1.5;}
 
         .toast{position:fixed;z-index:500;left:50%;bottom:84px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#131c35;border:1px solid rgba(6,182,212,.45);color:white;padding:12px 18px;border-radius:15px;font-size:12px;font-weight:700;box-shadow:0 20px 40px rgba(0,0,0,.55);transition:.28s cubic-bezier(0.16, 1, 0.3, 1);max-width:90vw;text-align:center;}
-        @media(min-width: 768px){.toast{bottom:28px;}}
+        @media(min-width: 768px){.toast{bottom:88px;}}
         .toast.show{opacity:1;transform:translate(-50%,0);}
         .empty{padding:28px 10px;text-align:center;color:var(--muted);font-size:12px;}
     </style>
@@ -670,21 +672,7 @@
                     </div>
                 </div>
 
-                <!-- Desktop & Laptop Navigation -->
-                <nav class="desktop-nav" aria-label="Desktop Navigation">
-                    <button type="button" id="dnavHome" class="dnav-btn active" onclick="openView('home')">
-                        <i class="fa-solid fa-house"></i> Home
-                    </button>
-                    <button type="button" id="dnavWithdraw" class="dnav-btn" onclick="openView('withdraw')">
-                        <i class="fa-solid fa-rocket"></i> Boost
-                    </button>
-                    <button type="button" id="dnavTasks" class="dnav-btn" onclick="openView('tasks')">
-                        <i class="fa-solid fa-list-check"></i> Tasks
-                    </button>
-                    <button type="button" id="dnavProfile" class="dnav-btn" onclick="openView('profile')">
-                        <i class="fa-solid fa-user"></i> Profile
-                    </button>
-                </nav>
+
 
                 <div class="topbar-right">
                     <div class="coin-pill" onclick="openView('withdraw')" title="Go to Social Booster">
